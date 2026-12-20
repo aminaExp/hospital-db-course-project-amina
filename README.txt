@@ -1,7 +1,7 @@
 HOSPITAL DATA MANAGEMENT SYSTEM (MySQL)
 Database Systems course project
 Nanjing University of Information Science & Technology
-Student: Amina Mounsifi   Student ID: 202453080174   Tutor: 谈玲 Ling Tan
+Student: Basma El Asri    Student ID: 202453080044   Tutor: 谈玲 Ling Tan
 Date: 2026-12-20
 GitHub Repository: https://github.com/aminaExp/hospital-db-course-project-amina
 =====================================================================
